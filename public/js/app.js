@@ -275,9 +275,8 @@
       '<div class="view">' +
         '<div class="ticket">' +
           '<div class="hero">' +
-            '<div class="hero-top"><span class="hero-kicker">ZERO-PII · 嘉義 A/B/C 組</span><span class="hero-status">本機運算</span></div>' +
             '<div class="hero-shift">建立你的班表</div>' +
-            '<p class="hero-hint">依個資保護原則，本系統不儲存任何員工名單。只要設定「自訂名稱＋任一天基準日＋當天班號」，即可立即推算全年班表、月曆與多人同休對比。</p>' +
+            '<p class="hero-hint">本系統不儲存任何員工名單。只要設定「自訂名稱＋任一天基準日＋當天班號」，即可立即推算全年班表、月曆與多人同休對比。</p>' +
           '</div>' +
           '<div style="padding:16px;display:flex;flex-direction:column;gap:10px">' +
             '<button class="btn btn-primary btn-block" type="button" data-action="open-add-person" data-self="1">' +

@@ -3,7 +3,7 @@
  *   - 靜態核心檔案：Stale-While-Revalidate / Cache-First，支援離線開啟
  *   - 公開班表 JSON：Network-First（有網路抓最新改點班表，無網路自動用離線快取）
  */
-var CACHE_NAME = 'chs-v1';
+var CACHE_NAME = 'chs-v2';
 var CORE_ASSETS = [
   './',
   './index.html',

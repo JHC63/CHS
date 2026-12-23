@@ -1,6 +1,6 @@
 {
-  "name": "嘉義車長班表（ABC組）",
-  "short_name": "嘉義班表",
+  "name": "嘉車班表",
+  "short_name": "嘉車班表",
   "description": "嘉義車長 A/B/C 組零個資純本機班表查詢與多人對比工具",
   "start_url": "./",
   "scope": "./",
