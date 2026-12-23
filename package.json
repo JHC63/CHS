@@ -1,0 +1,10 @@
+{
+  "name": "chs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "嘉義車長（A/B/C組）零個資純前端班表查詢 PWA（Cloudflare Pages）",
+  "scripts": {
+    "dev": "node test/serve.js",
+    "test": "node test/run-engine.js"
+  }
+}

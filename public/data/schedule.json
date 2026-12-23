@@ -1,0 +1,3967 @@
+{
+  "schemaVersion": 1,
+  "effectiveDate": "2026-07-01",
+  "generatedAt": "2026-12-23T05:05:00.000Z",
+  "groups": {
+    "A": 47,
+    "B": 47,
+    "C": 20
+  },
+  "schedule": [
+    {
+      "group": "A",
+      "index": 1,
+      "number": "001-1",
+      "train": "154 1288便",
+      "on": "19:13",
+      "off": "0:37"
+    },
+    {
+      "group": "A",
+      "index": 2,
+      "number": "001-2",
+      "train": "125",
+      "on": "11:45",
+      "off": "16:47"
+    },
+    {
+      "group": "A",
+      "index": 3,
+      "number": "002-1",
+      "train": "2204 2193 175",
+      "on": "11:59",
+      "off": "22:11"
+    },
+    {
+      "group": "A",
+      "index": 4,
+      "number": "002-2",
+      "train": "116",
+      "on": "8:10",
+      "off": "11:05"
+    },
+    {
+      "group": "A",
+      "index": 5,
+      "number": "003-1",
+      "train": "105 3222 3238便",
+      "on": "10:07",
+      "off": "20:05"
+    },
+    {
+      "group": "A",
+      "index": 6,
+      "number": "003-2",
+      "train": "102 2103",
+      "on": "4:17",
+      "off": "9:04"
+    },
+    {
+      "group": "A",
+      "index": 7,
+      "number": "004",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "A",
+      "index": 8,
+      "number": "005-1",
+      "train": "152",
+      "on": "19:48",
+      "off": "21:57"
+    },
+    {
+      "group": "A",
+      "index": 9,
+      "number": "005-2",
+      "train": "114 123",
+      "on": "9:50",
+      "off": "16:06"
+    },
+    {
+      "group": "A",
+      "index": 10,
+      "number": "006-1",
+      "train": "3010 3029 3257",
+      "on": "13:11",
+      "off": "22:46"
+    },
+    {
+      "group": "A",
+      "index": 11,
+      "number": "006-2",
+      "train": "114",
+      "on": "6:50",
+      "off": "9:54"
+    },
+    {
+      "group": "A",
+      "index": 12,
+      "number": "007-1",
+      "train": "3178 3257 175 2274便",
+      "on": "12:34",
+      "off": "20:25"
+    },
+    {
+      "group": "A",
+      "index": 13,
+      "number": "007-2",
+      "train": "270A 270 191便",
+      "on": "4:40",
+      "off": "9:03"
+    },
+    {
+      "group": "A",
+      "index": 14,
+      "number": "008",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "A",
+      "index": 15,
+      "number": "009-1",
+      "train": "138",
+      "on": "16:11",
+      "off": "21:34"
+    },
+    {
+      "group": "A",
+      "index": 16,
+      "number": "009-2",
+      "train": "111",
+      "on": "6:43",
+      "off": "11:25"
+    },
+    {
+      "group": "A",
+      "index": 17,
+      "number": "010-1",
+      "train": "109 138 2274",
+      "on": "11:06",
+      "off": "21:50"
+    },
+    {
+      "group": "A",
+      "index": 18,
+      "number": "010-2",
+      "train": "2123",
+      "on": "8:16",
+      "off": "11:04"
+    },
+    {
+      "group": "A",
+      "index": 19,
+      "number": "011-1",
+      "train": "111 132 135 3251便",
+      "on": "10:18",
+      "off": "21:57"
+    },
+    {
+      "group": "A",
+      "index": 20,
+      "number": "011-2",
+      "train": "162",
+      "on": "6:44",
+      "off": "9:33"
+    },
+    {
+      "group": "A",
+      "index": 21,
+      "number": "012",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "A",
+      "index": 22,
+      "number": "013-1",
+      "train": "123 3023便 3272",
+      "on": "14:58",
+      "off": "23:20"
+    },
+    {
+      "group": "A",
+      "index": 23,
+      "number": "013-2",
+      "train": "114 131",
+      "on": "8:46",
+      "off": "13:24"
+    },
+    {
+      "group": "A",
+      "index": 24,
+      "number": "014-1",
+      "train": "2224 135 150 2257",
+      "on": "13:47",
+      "off": "0:15"
+    },
+    {
+      "group": "A",
+      "index": 25,
+      "number": "014-2",
+      "train": "跨夜",
+      "on": "",
+      "off": "0:15"
+    },
+    {
+      "group": "A",
+      "index": 26,
+      "number": "015",
+      "train": "休息日",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "A",
+      "index": 27,
+      "number": "016",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "A",
+      "index": 28,
+      "number": "017-1",
+      "train": "142 143",
+      "on": "16:49",
+      "off": "21:28"
+    },
+    {
+      "group": "A",
+      "index": 29,
+      "number": "017-2",
+      "train": "2004 2004B 3187",
+      "on": "5:53",
+      "off": "12:22"
+    },
+    {
+      "group": "A",
+      "index": 30,
+      "number": "018-1",
+      "train": "115 3071便 154 143",
+      "on": "12:03",
+      "off": "23:09"
+    },
+    {
+      "group": "A",
+      "index": 31,
+      "number": "018-2",
+      "train": "3172",
+      "on": "8:53",
+      "off": "13:06"
+    },
+    {
+      "group": "A",
+      "index": 32,
+      "number": "019-1",
+      "train": "131 3328便 150",
+      "on": "12:17",
+      "off": "20:07"
+    },
+    {
+      "group": "A",
+      "index": 33,
+      "number": "019-2",
+      "train": "2124 3157",
+      "on": "4:13",
+      "off": "9:28"
+    },
+    {
+      "group": "A",
+      "index": 34,
+      "number": "020",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "A",
+      "index": 35,
+      "number": "021-1",
+      "train": "125 3268便 156 156B 2257便",
+      "on": "15:39",
+      "off": "0:05"
+    },
+    {
+      "group": "A",
+      "index": 36,
+      "number": "021-2",
+      "train": "103 554便 134",
+      "on": "9:37",
+      "off": "16:19"
+    },
+    {
+      "group": "A",
+      "index": 37,
+      "number": "022-1",
+      "train": "3201 152",
+      "on": "12:25",
+      "off": "20:56"
+    },
+    {
+      "group": "A",
+      "index": 38,
+      "number": "022-2",
+      "train": "2144 3177",
+      "on": "6:04",
+      "off": "11:34"
+    },
+    {
+      "group": "A",
+      "index": 39,
+      "number": "023-1",
+      "train": "2194 3237 2264",
+      "on": "10:58",
+      "off": "20:46"
+    },
+    {
+      "group": "A",
+      "index": 40,
+      "number": "023-2",
+      "train": "3143",
+      "on": "5:02",
+      "off": "7:51"
+    },
+    {
+      "group": "A",
+      "index": 41,
+      "number": "024",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "A",
+      "index": 42,
+      "number": "025-1",
+      "train": "132",
+      "on": "14:40",
+      "off": "19:15"
+    },
+    {
+      "group": "A",
+      "index": 43,
+      "number": "025-2",
+      "train": "115A 115",
+      "on": "7:02",
+      "off": "13:11"
+    },
+    {
+      "group": "A",
+      "index": 44,
+      "number": "026-1",
+      "train": "3217 3282 3292B便",
+      "on": "14:03",
+      "off": "0:39"
+    },
+    {
+      "group": "A",
+      "index": 45,
+      "number": "026-2",
+      "train": "跨夜",
+      "on": "",
+      "off": "0:39"
+    },
+    {
+      "group": "A",
+      "index": 46,
+      "number": "027",
+      "train": "休息日",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "A",
+      "index": 47,
+      "number": "028",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "B",
+      "index": 1,
+      "number": "029-1",
+      "train": "3228 3297",
+      "on": "17:27",
+      "off": "23:19"
+    },
+    {
+      "group": "B",
+      "index": 2,
+      "number": "029-2",
+      "train": "3128 3207 2173",
+      "on": "7:40",
+      "off": "15:40"
+    },
+    {
+      "group": "B",
+      "index": 3,
+      "number": "030-1",
+      "train": "2234 3267",
+      "on": "14:44",
+      "off": "20:15"
+    },
+    {
+      "group": "B",
+      "index": 4,
+      "number": "030-2",
+      "train": "3131 3188",
+      "on": "5:20",
+      "off": "14:28"
+    },
+    {
+      "group": "B",
+      "index": 5,
+      "number": "031-1",
+      "train": "7202",
+      "on": "14:18",
+      "off": "19:30"
+    },
+    {
+      "group": "B",
+      "index": 6,
+      "number": "031-2",
+      "train": "7801",
+      "on": "4:03",
+      "off": "8:44"
+    },
+    {
+      "group": "B",
+      "index": 7,
+      "number": "032",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "B",
+      "index": 8,
+      "number": "033-1",
+      "train": "2244 2223",
+      "on": "15:49",
+      "off": "21:34"
+    },
+    {
+      "group": "B",
+      "index": 9,
+      "number": "033-2",
+      "train": "3137 3192",
+      "on": "5:47",
+      "off": "15:08"
+    },
+    {
+      "group": "B",
+      "index": 10,
+      "number": "034-1",
+      "train": "2214 3247 3252",
+      "on": "12:59",
+      "off": "22:51"
+    },
+    {
+      "group": "B",
+      "index": 11,
+      "number": "034-2",
+      "train": "2113 3152B 3181A",
+      "on": "7:07",
+      "off": "11:50"
+    },
+    {
+      "group": "B",
+      "index": 12,
+      "number": "035-1",
+      "train": "3158 2183 3231 3251便",
+      "on": "10:33",
+      "off": "18:58"
+    },
+    {
+      "group": "B",
+      "index": 13,
+      "number": "035-2",
+      "train": "2134A 2134 3167",
+      "on": "4:35",
+      "off": "10:35"
+    },
+    {
+      "group": "B",
+      "index": 14,
+      "number": "036",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "B",
+      "index": 15,
+      "number": "037-1",
+      "train": "3208 3277 2294",
+      "on": "15:29",
+      "off": "23:55"
+    },
+    {
+      "group": "B",
+      "index": 16,
+      "number": "037-2",
+      "train": "2133",
+      "on": "9:14",
+      "off": "11:56"
+    },
+    {
+      "group": "B",
+      "index": 17,
+      "number": "038-1",
+      "train": "3197 3268",
+      "on": "11:57",
+      "off": "22:53"
+    },
+    {
+      "group": "B",
+      "index": 18,
+      "number": "038-2",
+      "train": "2154 3197",
+      "on": "7:00",
+      "off": "13:05"
+    },
+    {
+      "group": "B",
+      "index": 19,
+      "number": "039-1",
+      "train": "7802",
+      "on": "14:19",
+      "off": "20:25"
+    },
+    {
+      "group": "B",
+      "index": 20,
+      "number": "039-2",
+      "train": "2003",
+      "on": "6:00",
+      "off": "8:27"
+    },
+    {
+      "group": "B",
+      "index": 21,
+      "number": "040",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "B",
+      "index": 22,
+      "number": "041-1",
+      "train": "7201 145便",
+      "on": "15:57",
+      "off": "0:00"
+    },
+    {
+      "group": "B",
+      "index": 23,
+      "number": "041-2",
+      "train": "3062便 7202",
+      "on": "8:40",
+      "off": "15:26"
+    },
+    {
+      "group": "B",
+      "index": 24,
+      "number": "042-1",
+      "train": "3227 3288 3292B便",
+      "on": "15:10",
+      "off": "0:39"
+    },
+    {
+      "group": "B",
+      "index": 25,
+      "number": "042-2",
+      "train": "跨夜",
+      "on": "",
+      "off": "0:39"
+    },
+    {
+      "group": "B",
+      "index": 26,
+      "number": "043",
+      "train": "休息日",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "B",
+      "index": 27,
+      "number": "044",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "B",
+      "index": 28,
+      "number": "045-1",
+      "train": "2254 3287 3272 3272B",
+      "on": "17:08",
+      "off": "0:29"
+    },
+    {
+      "group": "B",
+      "index": 29,
+      "number": "045-2",
+      "train": "2143",
+      "on": "10:12",
+      "off": "12:47"
+    },
+    {
+      "group": "B",
+      "index": 30,
+      "number": "046-1",
+      "train": "3207 3217便 3278",
+      "on": "13:14",
+      "off": "23:50"
+    },
+    {
+      "group": "B",
+      "index": 31,
+      "number": "046-2",
+      "train": "3138 3207",
+      "on": "8:36",
+      "off": "14:22"
+    },
+    {
+      "group": "B",
+      "index": 32,
+      "number": "047-1",
+      "train": "3177 3232便",
+      "on": "10:26",
+      "off": "16:22"
+    },
+    {
+      "group": "B",
+      "index": 33,
+      "number": "047-2",
+      "train": "3118",
+      "on": "4:23",
+      "off": "7:37"
+    },
+    {
+      "group": "B",
+      "index": 34,
+      "number": "048",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "B",
+      "index": 35,
+      "number": "049-1",
+      "train": "3188 3267 2243",
+      "on": "13:20",
+      "off": "22:54"
+    },
+    {
+      "group": "B",
+      "index": 36,
+      "number": "049-2",
+      "train": "3132 2153",
+      "on": "7:55",
+      "off": "13:59"
+    },
+    {
+      "group": "B",
+      "index": 37,
+      "number": "050-1",
+      "train": "3198 2213",
+      "on": "14:21",
+      "off": "19:52"
+    },
+    {
+      "group": "B",
+      "index": 38,
+      "number": "050-2",
+      "train": "3127 3178",
+      "on": "4:55",
+      "off": "13:42"
+    },
+    {
+      "group": "B",
+      "index": 39,
+      "number": "051-1",
+      "train": "3231",
+      "on": "15:50",
+      "off": "20:05"
+    },
+    {
+      "group": "B",
+      "index": 40,
+      "number": "051-2",
+      "train": "3128",
+      "on": "4:22",
+      "off": "8:48"
+    },
+    {
+      "group": "B",
+      "index": 41,
+      "number": "052",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "B",
+      "index": 42,
+      "number": "053-1",
+      "train": "3258",
+      "on": "20:38",
+      "off": "22:37"
+    },
+    {
+      "group": "B",
+      "index": 43,
+      "number": "053-2",
+      "train": "3131 3141A 3141",
+      "on": "4:31",
+      "off": "7:38"
+    },
+    {
+      "group": "B",
+      "index": 44,
+      "number": "054-1",
+      "train": "2184 3227 3238 2253 2253B 3292B便",
+      "on": "10:05",
+      "off": "0:39"
+    },
+    {
+      "group": "B",
+      "index": 45,
+      "number": "054-2",
+      "train": "跨夜",
+      "on": "",
+      "off": "0:39"
+    },
+    {
+      "group": "B",
+      "index": 46,
+      "number": "055",
+      "train": "休息日",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "B",
+      "index": 47,
+      "number": "056",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "C",
+      "index": 1,
+      "number": "057-1",
+      "train": "3221",
+      "on": "14:26",
+      "off": "19:05"
+    },
+    {
+      "group": "C",
+      "index": 2,
+      "number": "057-2",
+      "train": "108 109",
+      "on": "4:48",
+      "off": "12:14"
+    },
+    {
+      "group": "C",
+      "index": 3,
+      "number": "058-1",
+      "train": "3161 142",
+      "on": "8:39",
+      "off": "17:57"
+    },
+    {
+      "group": "C",
+      "index": 4,
+      "number": "059-1",
+      "train": "3237",
+      "on": "16:16",
+      "off": "20:40"
+    },
+    {
+      "group": "C",
+      "index": 5,
+      "number": "059-2",
+      "train": "3138",
+      "on": "5:09",
+      "off": "9:43"
+    },
+    {
+      "group": "C",
+      "index": 6,
+      "number": "060",
+      "train": "休息日",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "C",
+      "index": 7,
+      "number": "061",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "C",
+      "index": 8,
+      "number": "062-1",
+      "train": "3242 3242B 3271A 3271",
+      "on": "19:05",
+      "off": "21:50"
+    },
+    {
+      "group": "C",
+      "index": 9,
+      "number": "062-2",
+      "train": "3141 3198",
+      "on": "6:30",
+      "off": "15:28"
+    },
+    {
+      "group": "C",
+      "index": 10,
+      "number": "063-1",
+      "train": "2174 171",
+      "on": "9:09",
+      "off": "13:47"
+    },
+    {
+      "group": "C",
+      "index": 11,
+      "number": "064-1",
+      "train": "3148(六3146) 3217 3241便",
+      "on": "9:37",
+      "off": "18:16"
+    },
+    {
+      "group": "C",
+      "index": 12,
+      "number": "064-2",
+      "train": "2138A 2138 103",
+      "on": "4:31",
+      "off": "10:45"
+    },
+    {
+      "group": "C",
+      "index": 13,
+      "number": "065",
+      "train": "休息日",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "C",
+      "index": 14,
+      "number": "066",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "C",
+      "index": 15,
+      "number": "067-1",
+      "train": "3192 3023 3241",
+      "on": "14:00",
+      "off": "21:03"
+    },
+    {
+      "group": "C",
+      "index": 16,
+      "number": "067-2",
+      "train": "3158",
+      "on": "7:17",
+      "off": "11:41"
+    },
+    {
+      "group": "C",
+      "index": 17,
+      "number": "068-1",
+      "train": "3218 3297 2263",
+      "on": "16:34",
+      "off": "0:41"
+    },
+    {
+      "group": "C",
+      "index": 18,
+      "number": "068-2",
+      "train": "跨夜",
+      "on": "",
+      "off": "0:41"
+    },
+    {
+      "group": "C",
+      "index": 19,
+      "number": "069",
+      "train": "休息日",
+      "on": "",
+      "off": ""
+    },
+    {
+      "group": "C",
+      "index": 20,
+      "number": "070",
+      "train": "例假",
+      "on": "",
+      "off": ""
+    }
+  ],
+  "scheduleS": [
+    {
+      "number": "001-1-1",
+      "train": "154",
+      "sStation": "嘉義",
+      "aStation": "南港",
+      "bTime": "",
+      "sTime": "19:53",
+      "aTime": "23:01",
+      "group": "A",
+      "index": 1
+    },
+    {
+      "number": "001-1-2",
+      "train": "1288便",
+      "sStation": "南港",
+      "aStation": "七堵",
+      "bTime": "",
+      "sTime": "23:57",
+      "aTime": "0:17",
+      "group": "A",
+      "index": 1
+    },
+    {
+      "number": "001-2-1",
+      "train": "125",
+      "sStation": "七堵",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "12:25",
+      "aTime": "16:17",
+      "group": "A",
+      "index": 2
+    },
+    {
+      "number": "002-1-1",
+      "train": "2204",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "12:39",
+      "aTime": "14:11",
+      "group": "A",
+      "index": 3
+    },
+    {
+      "number": "002-1-2",
+      "train": "2193",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "15:43",
+      "aTime": "17:19",
+      "group": "A",
+      "index": 3
+    },
+    {
+      "number": "002-1-3",
+      "train": "175",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "19:38",
+      "aTime": "21:41",
+      "group": "A",
+      "index": 3
+    },
+    {
+      "number": "002-2-1",
+      "train": "116",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "8:50",
+      "aTime": "10:35",
+      "group": "A",
+      "index": 4
+    },
+    {
+      "number": "003-1-1",
+      "train": "105",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "10:47",
+      "aTime": "12:51",
+      "group": "A",
+      "index": 5
+    },
+    {
+      "number": "003-1-2",
+      "train": "3222",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "14:08",
+      "aTime": "17:44",
+      "group": "A",
+      "index": 5
+    },
+    {
+      "number": "003-1-3",
+      "train": "3238便",
+      "sStation": "嘉義",
+      "aStation": "斗六",
+      "bTime": "",
+      "sTime": "19:13",
+      "aTime": "19:45",
+      "group": "A",
+      "index": 5
+    },
+    {
+      "number": "003-2-1",
+      "train": "102",
+      "sStation": "斗六",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "4:57",
+      "aTime": "5:38",
+      "group": "A",
+      "index": 6
+    },
+    {
+      "number": "003-2-2",
+      "train": "2103",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "7:04",
+      "aTime": "8:34",
+      "group": "A",
+      "index": 6
+    },
+    {
+      "number": "004",
+      "train": "例假(第一週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "A",
+      "index": 7
+    },
+    {
+      "number": "005-1-1",
+      "train": "152",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "20:28",
+      "aTime": "21:27",
+      "group": "A",
+      "index": 8
+    },
+    {
+      "number": "005-2-1",
+      "train": "114",
+      "sStation": "彰化",
+      "aStation": "新竹",
+      "bTime": "",
+      "sTime": "10:30",
+      "aTime": "11:49",
+      "group": "A",
+      "index": 9
+    },
+    {
+      "number": "005-2-2",
+      "train": "123",
+      "sStation": "新竹",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "13:10",
+      "aTime": "15:36",
+      "group": "A",
+      "index": 9
+    },
+    {
+      "number": "006-1-1",
+      "train": "3010",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "13:51",
+      "aTime": "15:20",
+      "group": "A",
+      "index": 10
+    },
+    {
+      "number": "006-1-2",
+      "train": "3029",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "16:14",
+      "aTime": "17:23",
+      "group": "A",
+      "index": 10
+    },
+    {
+      "number": "006-1-3",
+      "train": "3257",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "19:04",
+      "aTime": "22:16",
+      "group": "A",
+      "index": 10
+    },
+    {
+      "number": "006-2-1",
+      "train": "114",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "7:30",
+      "aTime": "9:24",
+      "group": "A",
+      "index": 11
+    },
+    {
+      "number": "007-1-1",
+      "train": "3178",
+      "sStation": "嘉義",
+      "aStation": "后里",
+      "bTime": "",
+      "sTime": "13:14",
+      "aTime": "15:54",
+      "group": "A",
+      "index": 12
+    },
+    {
+      "number": "007-1-2",
+      "train": "3257",
+      "sStation": "后里",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "16:16",
+      "aTime": "17:07",
+      "group": "A",
+      "index": 12
+    },
+    {
+      "number": "007-1-3",
+      "train": "175",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "18:36",
+      "aTime": "19:36",
+      "group": "A",
+      "index": 12
+    },
+    {
+      "number": "007-1-4",
+      "train": "2274便",
+      "sStation": "嘉義",
+      "aStation": "民雄",
+      "bTime": "",
+      "sTime": "19:56",
+      "aTime": "20:05",
+      "group": "A",
+      "index": 12
+    },
+    {
+      "number": "007-2-1",
+      "train": "270A",
+      "sStation": "民雄",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "5:20",
+      "aTime": "5:29",
+      "group": "A",
+      "index": 13
+    },
+    {
+      "number": "007-2-2",
+      "train": "270",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "5:52",
+      "aTime": "7:03",
+      "group": "A",
+      "index": 13
+    },
+    {
+      "number": "007-2-3",
+      "train": "191便",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "7:55",
+      "aTime": "8:43",
+      "group": "A",
+      "index": 13
+    },
+    {
+      "number": "008",
+      "train": "例假(第二週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "A",
+      "index": 14
+    },
+    {
+      "number": "009-1-1",
+      "train": "138",
+      "sStation": "嘉義",
+      "aStation": "七堵",
+      "bTime": "",
+      "sTime": "16:51",
+      "aTime": "21:04",
+      "group": "A",
+      "index": 15
+    },
+    {
+      "number": "009-2-1",
+      "train": "111",
+      "sStation": "七堵",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "7:23",
+      "aTime": "10:55",
+      "group": "A",
+      "index": 16
+    },
+    {
+      "number": "010-1-1",
+      "train": "109",
+      "sStation": "嘉義",
+      "aStation": "屏東",
+      "bTime": "",
+      "sTime": "11:46",
+      "aTime": "13:30",
+      "group": "A",
+      "index": 17
+    },
+    {
+      "number": "010-1-2",
+      "train": "138",
+      "sStation": "屏東",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "15:08",
+      "aTime": "16:49",
+      "group": "A",
+      "index": 17
+    },
+    {
+      "number": "010-1-3",
+      "train": "2274",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "19:56",
+      "aTime": "21:20",
+      "group": "A",
+      "index": 17
+    },
+    {
+      "number": "010-2-1",
+      "train": "2123",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "8:56",
+      "aTime": "10:34",
+      "group": "A",
+      "index": 18
+    },
+    {
+      "number": "011-1-1",
+      "train": "111",
+      "sStation": "嘉義",
+      "aStation": "枋寮",
+      "bTime": "",
+      "sTime": "10:58",
+      "aTime": "12:52",
+      "group": "A",
+      "index": 19
+    },
+    {
+      "number": "011-1-2",
+      "train": "132",
+      "sStation": "枋寮",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "13:23",
+      "aTime": "15:18",
+      "group": "A",
+      "index": 19
+    },
+    {
+      "number": "011-1-3",
+      "train": "135",
+      "sStation": "嘉義",
+      "aStation": "屏東",
+      "bTime": "",
+      "sTime": "18:43",
+      "aTime": "20:26",
+      "group": "A",
+      "index": 19
+    },
+    {
+      "number": "011-1-4",
+      "train": "3251便",
+      "sStation": "屏東",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "21:18",
+      "aTime": "21:37",
+      "group": "A",
+      "index": 19
+    },
+    {
+      "number": "011-2-1",
+      "train": "162",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "7:24",
+      "aTime": "9:03",
+      "group": "A",
+      "index": 20
+    },
+    {
+      "number": "012",
+      "train": "例假(第三週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "A",
+      "index": 21
+    },
+    {
+      "number": "013-1-1",
+      "train": "123",
+      "sStation": "嘉義",
+      "aStation": "屏東",
+      "bTime": "",
+      "sTime": "15:38",
+      "aTime": "17:23",
+      "group": "A",
+      "index": 22
+    },
+    {
+      "number": "013-1-2",
+      "train": "3023便",
+      "sStation": "屏東",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "18:33",
+      "aTime": "18:44",
+      "group": "A",
+      "index": 22
+    },
+    {
+      "number": "013-1-3",
+      "train": "3272",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "19:52",
+      "aTime": "22:50",
+      "group": "A",
+      "index": 22
+    },
+    {
+      "number": "013-2-1",
+      "train": "114",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "9:26",
+      "aTime": "10:28",
+      "group": "A",
+      "index": 23
+    },
+    {
+      "number": "013-2-2",
+      "train": "131",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "12:06",
+      "aTime": "12:54",
+      "group": "A",
+      "index": 23
+    },
+    {
+      "number": "014-1-1",
+      "train": "2224",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "14:27",
+      "aTime": "15:58",
+      "group": "A",
+      "index": 24
+    },
+    {
+      "number": "014-1-2",
+      "train": "135",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "17:38",
+      "aTime": "18:40",
+      "group": "A",
+      "index": 24
+    },
+    {
+      "number": "014-1-3",
+      "train": "150",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "19:39",
+      "aTime": "20:46",
+      "group": "A",
+      "index": 24
+    },
+    {
+      "number": "014-1-4",
+      "train": "2257",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "22:13",
+      "aTime": "23:45",
+      "group": "A",
+      "index": 24
+    },
+    {
+      "number": "014-2-1",
+      "train": "跨夜",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "0:15",
+      "group": "A",
+      "index": 25
+    },
+    {
+      "number": "015",
+      "train": "休息日",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "A",
+      "index": 26
+    },
+    {
+      "number": "016",
+      "train": "例假(第四週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "A",
+      "index": 27
+    },
+    {
+      "number": "017-1-1",
+      "train": "142",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "17:29",
+      "aTime": "18:35",
+      "group": "A",
+      "index": 28
+    },
+    {
+      "number": "017-1-2",
+      "train": "143",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "20:09",
+      "aTime": "20:58",
+      "group": "A",
+      "index": 28
+    },
+    {
+      "number": "017-2-1",
+      "train": "2004",
+      "sStation": "嘉義",
+      "aStation": "台中",
+      "bTime": "",
+      "sTime": "6:33",
+      "aTime": "8:13",
+      "group": "A",
+      "index": 29
+    },
+    {
+      "number": "017-2-2",
+      "train": "2004B",
+      "sStation": "台中",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "8:23",
+      "aTime": "8:40",
+      "group": "A",
+      "index": 29
+    },
+    {
+      "number": "017-2-3",
+      "train": "3187",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "10:20",
+      "aTime": "11:52",
+      "group": "A",
+      "index": 29
+    },
+    {
+      "number": "018-1-1",
+      "train": "115",
+      "sStation": "嘉義",
+      "aStation": "屏東",
+      "bTime": "",
+      "sTime": "12:43",
+      "aTime": "14:32",
+      "group": "A",
+      "index": 30
+    },
+    {
+      "number": "018-1-2",
+      "train": "3071便",
+      "sStation": "屏東",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "15:39",
+      "aTime": "15:58",
+      "group": "A",
+      "index": 30
+    },
+    {
+      "number": "018-1-3",
+      "train": "154",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "18:14",
+      "aTime": "19:51",
+      "group": "A",
+      "index": 30
+    },
+    {
+      "number": "018-1-4",
+      "train": "143",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "21:00",
+      "aTime": "22:39",
+      "group": "A",
+      "index": 30
+    },
+    {
+      "number": "018-2-1",
+      "train": "3172",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "9:33",
+      "aTime": "12:36",
+      "group": "A",
+      "index": 31
+    },
+    {
+      "number": "019-1-1",
+      "train": "131",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "12:57",
+      "aTime": "14:34",
+      "group": "A",
+      "index": 32
+    },
+    {
+      "number": "019-1-2",
+      "train": "3328便",
+      "sStation": "潮州",
+      "aStation": "屏東",
+      "bTime": "",
+      "sTime": "15:35",
+      "aTime": "15:53",
+      "group": "A",
+      "index": 32
+    },
+    {
+      "number": "019-1-3",
+      "train": "150",
+      "sStation": "屏東",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "17:48",
+      "aTime": "19:37",
+      "group": "A",
+      "index": 32
+    },
+    {
+      "number": "019-2-1",
+      "train": "2124",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "4:53",
+      "aTime": "6:21",
+      "group": "A",
+      "index": 33
+    },
+    {
+      "number": "019-2-2",
+      "train": "3157",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "7:30",
+      "aTime": "8:58",
+      "group": "A",
+      "index": 33
+    },
+    {
+      "number": "020",
+      "train": "例假(第五週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "A",
+      "index": 34
+    },
+    {
+      "number": "021-1-1",
+      "train": "125",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "16:19",
+      "aTime": "18:10",
+      "group": "A",
+      "index": 35
+    },
+    {
+      "number": "021-1-2",
+      "train": "3268便",
+      "sStation": "潮州",
+      "aStation": "屏東",
+      "bTime": "",
+      "sTime": "19:20",
+      "aTime": "19:38",
+      "group": "A",
+      "index": 35
+    },
+    {
+      "number": "021-1-3",
+      "train": "156",
+      "sStation": "屏東",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "20:43",
+      "aTime": "22:34",
+      "group": "A",
+      "index": 35
+    },
+    {
+      "number": "021-1-4",
+      "train": "156B",
+      "sStation": "嘉義",
+      "aStation": "民雄",
+      "bTime": "",
+      "sTime": "22:40",
+      "aTime": "22:48",
+      "group": "A",
+      "index": 35
+    },
+    {
+      "number": "021-1-5",
+      "train": "2257便",
+      "sStation": "民雄",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "23:35",
+      "aTime": "23:45",
+      "group": "A",
+      "index": 35
+    },
+    {
+      "number": "021-2-1",
+      "train": "103",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "10:17",
+      "aTime": "12:15",
+      "group": "A",
+      "index": 36
+    },
+    {
+      "number": "021-2-2",
+      "train": "554便",
+      "sStation": "潮州",
+      "aStation": "屏東",
+      "bTime": "",
+      "sTime": "12:57",
+      "aTime": "13:10",
+      "group": "A",
+      "index": 36
+    },
+    {
+      "number": "021-2-3",
+      "train": "134",
+      "sStation": "屏東",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "14:04",
+      "aTime": "15:49",
+      "group": "A",
+      "index": 36
+    },
+    {
+      "number": "022-1-1",
+      "train": "3201",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "13:05",
+      "aTime": "16:28",
+      "group": "A",
+      "index": 37
+    },
+    {
+      "number": "022-1-2",
+      "train": "152",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "18:27",
+      "aTime": "20:26",
+      "group": "A",
+      "index": 37
+    },
+    {
+      "number": "022-2-1",
+      "train": "2144",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "6:44",
+      "aTime": "8:10",
+      "group": "A",
+      "index": 38
+    },
+    {
+      "number": "022-2-2",
+      "train": "3177",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "9:25",
+      "aTime": "11:04",
+      "group": "A",
+      "index": 38
+    },
+    {
+      "number": "023-1-1",
+      "train": "2194",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "11:38",
+      "aTime": "13:08",
+      "group": "A",
+      "index": 39
+    },
+    {
+      "number": "023-1-2",
+      "train": "3237",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "15:25",
+      "aTime": "16:54",
+      "group": "A",
+      "index": 39
+    },
+    {
+      "number": "023-1-3",
+      "train": "2264",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "18:44",
+      "aTime": "20:16",
+      "group": "A",
+      "index": 39
+    },
+    {
+      "number": "023-2-1",
+      "train": "3143",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "5:42",
+      "aTime": "7:21",
+      "group": "A",
+      "index": 40
+    },
+    {
+      "number": "024",
+      "train": "例假(第六週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "A",
+      "index": 41
+    },
+    {
+      "number": "025-1-1",
+      "train": "132",
+      "sStation": "嘉義",
+      "aStation": "七堵",
+      "bTime": "",
+      "sTime": "15:20",
+      "aTime": "18:45",
+      "group": "A",
+      "index": 42
+    },
+    {
+      "number": "025-2-1",
+      "train": "115A",
+      "sStation": "七堵",
+      "aStation": "基隆",
+      "bTime": "",
+      "sTime": "7:42",
+      "aTime": "7:54",
+      "group": "A",
+      "index": 43
+    },
+    {
+      "number": "025-2-2",
+      "train": "115",
+      "sStation": "基隆",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "8:09",
+      "aTime": "12:41",
+      "group": "A",
+      "index": 43
+    },
+    {
+      "number": "026-1-1",
+      "train": "3217",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "14:43",
+      "aTime": "17:52",
+      "group": "A",
+      "index": 44
+    },
+    {
+      "number": "026-1-2",
+      "train": "3282",
+      "sStation": "潮州",
+      "aStation": "新營",
+      "bTime": "",
+      "sTime": "20:50",
+      "aTime": "23:26",
+      "group": "A",
+      "index": 44
+    },
+    {
+      "number": "026-1-3",
+      "train": "3292B便",
+      "sStation": "新營",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "0:03",
+      "aTime": "0:19",
+      "group": "A",
+      "index": 44
+    },
+    {
+      "number": "026-2-1",
+      "train": "跨夜",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "0:39",
+      "group": "A",
+      "index": 45
+    },
+    {
+      "number": "027",
+      "train": "休息日",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "A",
+      "index": 46
+    },
+    {
+      "number": "028",
+      "train": "例假(第七週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "A",
+      "index": 47
+    },
+    {
+      "number": "029-1-1",
+      "train": "3228",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "18:07",
+      "aTime": "19:46",
+      "group": "B",
+      "index": 1
+    },
+    {
+      "number": "029-1-2",
+      "train": "3297",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "21:21",
+      "aTime": "22:49",
+      "group": "B",
+      "index": 1
+    },
+    {
+      "number": "029-2-1",
+      "train": "3128",
+      "sStation": "嘉義",
+      "aStation": "后里",
+      "bTime": "",
+      "sTime": "8:20",
+      "aTime": "10:47",
+      "group": "B",
+      "index": 2
+    },
+    {
+      "number": "029-2-2",
+      "train": "3207",
+      "sStation": "后里",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "11:09",
+      "aTime": "12:20",
+      "group": "B",
+      "index": 2
+    },
+    {
+      "number": "029-2-3",
+      "train": "2173",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "13:46",
+      "aTime": "15:10",
+      "group": "B",
+      "index": 2
+    },
+    {
+      "number": "030-1-1",
+      "train": "2234",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "15:24",
+      "aTime": "16:50",
+      "group": "B",
+      "index": 3
+    },
+    {
+      "number": "030-1-2",
+      "train": "3267",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "18:14",
+      "aTime": "19:45",
+      "group": "B",
+      "index": 3
+    },
+    {
+      "number": "030-2-1",
+      "train": "3131",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "6:00",
+      "aTime": "8:57",
+      "group": "B",
+      "index": 4
+    },
+    {
+      "number": "030-2-2",
+      "train": "3188",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "10:45",
+      "aTime": "13:58",
+      "group": "B",
+      "index": 4
+    },
+    {
+      "number": "031-1-1",
+      "train": "7202",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "15:18",
+      "aTime": "18:30",
+      "group": "B",
+      "index": 5
+    },
+    {
+      "number": "031-2-1",
+      "train": "7801",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "5:03",
+      "aTime": "7:44",
+      "group": "B",
+      "index": 6
+    },
+    {
+      "number": "032",
+      "train": "例假(第一週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "B",
+      "index": 7
+    },
+    {
+      "number": "033-1-1",
+      "train": "2244",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "16:29",
+      "aTime": "18:08",
+      "group": "B",
+      "index": 8
+    },
+    {
+      "number": "033-1-2",
+      "train": "2223",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "19:09",
+      "aTime": "21:04",
+      "group": "B",
+      "index": 8
+    },
+    {
+      "number": "033-2-1",
+      "train": "3137",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "6:27",
+      "aTime": "9:31",
+      "group": "B",
+      "index": 9
+    },
+    {
+      "number": "033-2-2",
+      "train": "3192",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "11:27",
+      "aTime": "14:38",
+      "group": "B",
+      "index": 9
+    },
+    {
+      "number": "034-1-1",
+      "train": "2214",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "13:39",
+      "aTime": "15:03",
+      "group": "B",
+      "index": 10
+    },
+    {
+      "number": "034-1-2",
+      "train": "3247",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "16:03",
+      "aTime": "17:41",
+      "group": "B",
+      "index": 10
+    },
+    {
+      "number": "034-1-3",
+      "train": "3252",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "20:56",
+      "aTime": "22:21",
+      "group": "B",
+      "index": 10
+    },
+    {
+      "number": "034-2-1",
+      "train": "2113",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "7:47",
+      "aTime": "9:31",
+      "group": "B",
+      "index": 11
+    },
+    {
+      "number": "034-2-2",
+      "train": "3152B",
+      "sStation": "嘉義",
+      "aStation": "民雄",
+      "bTime": "",
+      "sTime": "10:49",
+      "aTime": "10:59",
+      "group": "B",
+      "index": 11
+    },
+    {
+      "number": "034-2-3",
+      "train": "3181A",
+      "sStation": "民雄",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "11:12",
+      "aTime": "11:20",
+      "group": "B",
+      "index": 11
+    },
+    {
+      "number": "035-1-1",
+      "train": "3158",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "11:13",
+      "aTime": "12:51",
+      "group": "B",
+      "index": 12
+    },
+    {
+      "number": "035-1-2",
+      "train": "2183",
+      "sStation": "彰化",
+      "aStation": "斗南",
+      "bTime": "",
+      "sTime": "14:57",
+      "aTime": "15:59",
+      "group": "B",
+      "index": 12
+    },
+    {
+      "number": "035-1-3",
+      "train": "3231",
+      "sStation": "斗南",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "16:05",
+      "aTime": "16:28",
+      "group": "B",
+      "index": 12
+    },
+    {
+      "number": "035-1-4",
+      "train": "3251便",
+      "sStation": "嘉義",
+      "aStation": "新營",
+      "bTime": "",
+      "sTime": "18:17",
+      "aTime": "18:38",
+      "group": "B",
+      "index": 12
+    },
+    {
+      "number": "035-2-1",
+      "train": "2134A",
+      "sStation": "新營",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "5:15",
+      "aTime": "5:32",
+      "group": "B",
+      "index": 13
+    },
+    {
+      "number": "035-2-2",
+      "train": "2134",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "5:34",
+      "aTime": "6:57",
+      "group": "B",
+      "index": 13
+    },
+    {
+      "number": "035-2-3",
+      "train": "3167",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "8:28",
+      "aTime": "10:05",
+      "group": "B",
+      "index": 13
+    },
+    {
+      "number": "036",
+      "train": "例假(第二週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "B",
+      "index": 14
+    },
+    {
+      "number": "037-1-1",
+      "train": "3208",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "16:09",
+      "aTime": "17:38",
+      "group": "B",
+      "index": 15
+    },
+    {
+      "number": "037-1-2",
+      "train": "3277",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "18:55",
+      "aTime": "20:27",
+      "group": "B",
+      "index": 15
+    },
+    {
+      "number": "037-1-3",
+      "train": "2294",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "22:01",
+      "aTime": "23:25",
+      "group": "B",
+      "index": 15
+    },
+    {
+      "number": "037-2-1",
+      "train": "2133",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "9:54",
+      "aTime": "11:26",
+      "group": "B",
+      "index": 16
+    },
+    {
+      "number": "038-1-1",
+      "train": "3197",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "12:37",
+      "aTime": "16:13",
+      "group": "B",
+      "index": 17
+    },
+    {
+      "number": "038-1-2",
+      "train": "3268",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "19:20",
+      "aTime": "22:23",
+      "group": "B",
+      "index": 17
+    },
+    {
+      "number": "038-2-1",
+      "train": "2154",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "7:40",
+      "aTime": "9:18",
+      "group": "B",
+      "index": 18
+    },
+    {
+      "number": "038-2-2",
+      "train": "3197",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "11:12",
+      "aTime": "12:35",
+      "group": "B",
+      "index": 18
+    },
+    {
+      "number": "039-1-1",
+      "train": "7802",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "16:59",
+      "aTime": "19:55",
+      "group": "B",
+      "index": 19
+    },
+    {
+      "number": "039-2-1",
+      "train": "2003",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "6:40",
+      "aTime": "7:57",
+      "group": "B",
+      "index": 20
+    },
+    {
+      "number": "040",
+      "train": "例假(第三週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "B",
+      "index": 21
+    },
+    {
+      "number": "041-1-1",
+      "train": "7201",
+      "sStation": "嘉義",
+      "aStation": "新左營",
+      "bTime": "",
+      "sTime": "18:57",
+      "aTime": "21:58",
+      "group": "B",
+      "index": 22
+    },
+    {
+      "number": "041-1-2",
+      "train": "145便",
+      "sStation": "新左營",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "22:57",
+      "aTime": "23:39",
+      "group": "B",
+      "index": 22
+    },
+    {
+      "number": "041-2-1",
+      "train": "3062便",
+      "sStation": "潮州",
+      "aStation": "新左營",
+      "bTime": "",
+      "sTime": "9:10",
+      "aTime": "10:02",
+      "group": "B",
+      "index": 23
+    },
+    {
+      "number": "041-2-2",
+      "train": "7202",
+      "sStation": "新左營",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "11:00",
+      "aTime": "14:56",
+      "group": "B",
+      "index": 23
+    },
+    {
+      "number": "042-1-1",
+      "train": "3227",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "15:50",
+      "aTime": "19:04",
+      "group": "B",
+      "index": 24
+    },
+    {
+      "number": "042-1-2",
+      "train": "3288",
+      "sStation": "潮州",
+      "aStation": "善化",
+      "bTime": "",
+      "sTime": "21:24",
+      "aTime": "23:36",
+      "group": "B",
+      "index": 24
+    },
+    {
+      "number": "042-1-3",
+      "train": "3292B便",
+      "sStation": "善化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "23:49",
+      "aTime": "0:19",
+      "group": "B",
+      "index": 24
+    },
+    {
+      "number": "042-2-1",
+      "train": "跨夜",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "0:39",
+      "group": "B",
+      "index": 25
+    },
+    {
+      "number": "043",
+      "train": "休息日",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "B",
+      "index": 26
+    },
+    {
+      "number": "044",
+      "train": "例假(第四週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "B",
+      "index": 27
+    },
+    {
+      "number": "045-1-1",
+      "train": "2254",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "17:48",
+      "aTime": "19:18",
+      "group": "B",
+      "index": 28
+    },
+    {
+      "number": "045-1-2",
+      "train": "3287",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "20:14",
+      "aTime": "21:39",
+      "group": "B",
+      "index": 28
+    },
+    {
+      "number": "045-1-3",
+      "train": "3272",
+      "sStation": "嘉義",
+      "aStation": "斗六",
+      "bTime": "",
+      "sTime": "22:52",
+      "aTime": "23:22",
+      "group": "B",
+      "index": 28
+    },
+    {
+      "number": "045-1-4",
+      "train": "3272B",
+      "sStation": "斗六",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "23:24",
+      "aTime": "23:59",
+      "group": "B",
+      "index": 28
+    },
+    {
+      "number": "045-2-1",
+      "train": "2143",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "10:52",
+      "aTime": "12:17",
+      "group": "B",
+      "index": 29
+    },
+    {
+      "number": "046-1-1",
+      "train": "3207",
+      "sStation": "嘉義",
+      "aStation": "屏東",
+      "bTime": "",
+      "sTime": "13:54",
+      "aTime": "16:44",
+      "group": "B",
+      "index": 30
+    },
+    {
+      "number": "046-1-2",
+      "train": "3217便",
+      "sStation": "屏東",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "17:33",
+      "aTime": "17:52",
+      "group": "B",
+      "index": 30
+    },
+    {
+      "number": "046-1-3",
+      "train": "3278",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "20:28",
+      "aTime": "23:20",
+      "group": "B",
+      "index": 30
+    },
+    {
+      "number": "046-2-1",
+      "train": "3138",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "9:16",
+      "aTime": "10:48",
+      "group": "B",
+      "index": 31
+    },
+    {
+      "number": "046-2-2",
+      "train": "3207",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "12:22",
+      "aTime": "13:52",
+      "group": "B",
+      "index": 31
+    },
+    {
+      "number": "047-1-1",
+      "train": "3177",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "11:06",
+      "aTime": "14:14",
+      "group": "B",
+      "index": 32
+    },
+    {
+      "number": "047-1-2",
+      "train": "3232便",
+      "sStation": "潮州",
+      "aStation": "高雄",
+      "bTime": "",
+      "sTime": "15:00",
+      "aTime": "16:02",
+      "group": "B",
+      "index": 32
+    },
+    {
+      "number": "047-2-1",
+      "train": "3118",
+      "sStation": "高雄",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "5:03",
+      "aTime": "7:07",
+      "group": "B",
+      "index": 33
+    },
+    {
+      "number": "048",
+      "train": "例假(第五週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "B",
+      "index": 34
+    },
+    {
+      "number": "049-1-1",
+      "train": "3188",
+      "sStation": "嘉義",
+      "aStation": "后里",
+      "bTime": "",
+      "sTime": "14:00",
+      "aTime": "16:47",
+      "group": "B",
+      "index": 35
+    },
+    {
+      "number": "049-1-2",
+      "train": "3267",
+      "sStation": "后里",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "17:15",
+      "aTime": "18:12",
+      "group": "B",
+      "index": 35
+    },
+    {
+      "number": "049-1-3",
+      "train": "2243",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "21:00",
+      "aTime": "22:24",
+      "group": "B",
+      "index": 35
+    },
+    {
+      "number": "049-2-1",
+      "train": "3132",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "8:35",
+      "aTime": "10:07",
+      "group": "B",
+      "index": 36
+    },
+    {
+      "number": "049-2-2",
+      "train": "2153",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "11:50",
+      "aTime": "13:29",
+      "group": "B",
+      "index": 36
+    },
+    {
+      "number": "050-1-1",
+      "train": "3198",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "15:01",
+      "aTime": "16:34",
+      "group": "B",
+      "index": 37
+    },
+    {
+      "number": "050-1-2",
+      "train": "2213",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "17:47",
+      "aTime": "19:22",
+      "group": "B",
+      "index": 37
+    },
+    {
+      "number": "050-2-1",
+      "train": "3127",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "5:35",
+      "aTime": "8:43",
+      "group": "B",
+      "index": 38
+    },
+    {
+      "number": "050-2-2",
+      "train": "3178",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "9:48",
+      "aTime": "13:12",
+      "group": "B",
+      "index": 38
+    },
+    {
+      "number": "051-1-1",
+      "train": "3231",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "16:30",
+      "aTime": "19:35",
+      "group": "B",
+      "index": 39
+    },
+    {
+      "number": "051-2-1",
+      "train": "3128",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "5:02",
+      "aTime": "8:18",
+      "group": "B",
+      "index": 40
+    },
+    {
+      "number": "052",
+      "train": "例假(第六週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "B",
+      "index": 41
+    },
+    {
+      "number": "053-1-1",
+      "train": "3258",
+      "sStation": "嘉義",
+      "aStation": "二水",
+      "bTime": "",
+      "sTime": "21:18",
+      "aTime": "22:07",
+      "group": "B",
+      "index": 42
+    },
+    {
+      "number": "053-2-1",
+      "train": "3131",
+      "sStation": "二水",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "5:11",
+      "aTime": "5:58",
+      "group": "B",
+      "index": 43
+    },
+    {
+      "number": "053-2-2",
+      "train": "3141A",
+      "sStation": "嘉義",
+      "aStation": "大林",
+      "bTime": "",
+      "sTime": "6:19",
+      "aTime": "6:34",
+      "group": "B",
+      "index": 43
+    },
+    {
+      "number": "053-2-3",
+      "train": "3141",
+      "sStation": "大林",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "6:53",
+      "aTime": "7:08",
+      "group": "B",
+      "index": 43
+    },
+    {
+      "number": "054-1-1",
+      "train": "2184",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "10:45",
+      "aTime": "12:15",
+      "group": "B",
+      "index": 44
+    },
+    {
+      "number": "054-1-2",
+      "train": "3227",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "14:09",
+      "aTime": "15:47",
+      "group": "B",
+      "index": 44
+    },
+    {
+      "number": "054-1-3",
+      "train": "3238",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "19:13",
+      "aTime": "20:51",
+      "group": "B",
+      "index": 44
+    },
+    {
+      "number": "054-1-4",
+      "train": "2253",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "21:47",
+      "aTime": "23:20",
+      "group": "B",
+      "index": 44
+    },
+    {
+      "number": "054-1-5",
+      "train": "2253B",
+      "sStation": "嘉義",
+      "aStation": "新營",
+      "bTime": "",
+      "sTime": "23:22",
+      "aTime": "23:38",
+      "group": "B",
+      "index": 44
+    },
+    {
+      "number": "054-1-6",
+      "train": "3292B便",
+      "sStation": "新營",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "0:03",
+      "aTime": "0:19",
+      "group": "B",
+      "index": 44
+    },
+    {
+      "number": "054-2-1",
+      "train": "跨夜",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "0:39",
+      "group": "B",
+      "index": 45
+    },
+    {
+      "number": "055",
+      "train": "休息日",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "B",
+      "index": 46
+    },
+    {
+      "number": "056",
+      "train": "例假(第七週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "B",
+      "index": 47
+    },
+    {
+      "number": "057-1-1",
+      "train": "3221",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "15:06",
+      "aTime": "18:35",
+      "group": "C",
+      "index": 1
+    },
+    {
+      "number": "057-2-1",
+      "train": "108",
+      "sStation": "潮州",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "5:28",
+      "aTime": "8:16",
+      "group": "C",
+      "index": 2
+    },
+    {
+      "number": "057-2-2",
+      "train": "109",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "10:47",
+      "aTime": "11:44",
+      "group": "C",
+      "index": 2
+    },
+    {
+      "number": "058-1-1",
+      "train": "3161",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "9:19",
+      "aTime": "12:45",
+      "group": "C",
+      "index": 3
+    },
+    {
+      "number": "058-1-2",
+      "train": "142",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "15:31",
+      "aTime": "17:27",
+      "group": "C",
+      "index": 3
+    },
+    {
+      "number": "059-1-1",
+      "train": "3237",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "16:56",
+      "aTime": "20:10",
+      "group": "C",
+      "index": 4
+    },
+    {
+      "number": "059-2-1",
+      "train": "3138",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "5:49",
+      "aTime": "9:13",
+      "group": "C",
+      "index": 5
+    },
+    {
+      "number": "060",
+      "train": "休息日",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "C",
+      "index": 6
+    },
+    {
+      "number": "061",
+      "train": "例假(第一週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "C",
+      "index": 7
+    },
+    {
+      "number": "062-1-1",
+      "train": "3242",
+      "sStation": "嘉義",
+      "aStation": "民雄",
+      "bTime": "",
+      "sTime": "19:45",
+      "aTime": "19:55",
+      "group": "C",
+      "index": 8
+    },
+    {
+      "number": "062-1-2",
+      "train": "3242B",
+      "sStation": "民雄",
+      "aStation": "斗南",
+      "bTime": "",
+      "sTime": "20:02",
+      "aTime": "20:13",
+      "group": "C",
+      "index": 8
+    },
+    {
+      "number": "062-1-3",
+      "train": "3271A",
+      "sStation": "斗南",
+      "aStation": "民雄",
+      "bTime": "",
+      "sTime": "20:59",
+      "aTime": "21:09",
+      "group": "C",
+      "index": 8
+    },
+    {
+      "number": "062-1-4",
+      "train": "3271",
+      "sStation": "民雄",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "21:11",
+      "aTime": "21:20",
+      "group": "C",
+      "index": 8
+    },
+    {
+      "number": "062-2-1",
+      "train": "3141",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "7:10",
+      "aTime": "10:31",
+      "group": "C",
+      "index": 9
+    },
+    {
+      "number": "062-2-2",
+      "train": "3198",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "11:41",
+      "aTime": "14:58",
+      "group": "C",
+      "index": 9
+    },
+    {
+      "number": "063-1-1",
+      "train": "2174",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "9:49",
+      "aTime": "11:19",
+      "group": "C",
+      "index": 10
+    },
+    {
+      "number": "063-1-2",
+      "train": "171",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "12:12",
+      "aTime": "13:17",
+      "group": "C",
+      "index": 10
+    },
+    {
+      "number": "064-1-1",
+      "train": "3148(3146)",
+      "sStation": "嘉義",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "10:17",
+      "aTime": "11:45",
+      "group": "C",
+      "index": 11
+    },
+    {
+      "number": "064-1-2",
+      "train": "3217",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "13:10",
+      "aTime": "14:41",
+      "group": "C",
+      "index": 11
+    },
+    {
+      "number": "064-1-3",
+      "train": "3241便",
+      "sStation": "嘉義",
+      "aStation": "善化",
+      "bTime": "",
+      "sTime": "17:13",
+      "aTime": "17:56",
+      "group": "C",
+      "index": 11
+    },
+    {
+      "number": "064-2-1",
+      "train": "2138A",
+      "sStation": "善化",
+      "aStation": "新營",
+      "bTime": "",
+      "sTime": "5:11",
+      "aTime": "5:25",
+      "group": "C",
+      "index": 12
+    },
+    {
+      "number": "064-2-2",
+      "train": "2138",
+      "sStation": "新營",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "5:27",
+      "aTime": "7:23",
+      "group": "C",
+      "index": 12
+    },
+    {
+      "number": "064-2-3",
+      "train": "103",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "9:17",
+      "aTime": "10:15",
+      "group": "C",
+      "index": 12
+    },
+    {
+      "number": "065",
+      "train": "休息日",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "C",
+      "index": 13
+    },
+    {
+      "number": "066",
+      "train": "例假(第二週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "C",
+      "index": 14
+    },
+    {
+      "number": "067-1-1",
+      "train": "3192",
+      "sStation": "嘉義",
+      "aStation": "斗六",
+      "bTime": "",
+      "sTime": "14:40",
+      "aTime": "15:22",
+      "group": "C",
+      "index": 15
+    },
+    {
+      "number": "067-1-2",
+      "train": "3023",
+      "sStation": "斗六",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "15:42",
+      "aTime": "16:10",
+      "group": "C",
+      "index": 15
+    },
+    {
+      "number": "067-1-3",
+      "train": "3241",
+      "sStation": "嘉義",
+      "aStation": "潮州",
+      "bTime": "",
+      "sTime": "17:13",
+      "aTime": "20:33",
+      "group": "C",
+      "index": 15
+    },
+    {
+      "number": "067-2-1",
+      "train": "3158",
+      "sStation": "潮州",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "7:57",
+      "aTime": "11:11",
+      "group": "C",
+      "index": 16
+    },
+    {
+      "number": "068-1-1",
+      "train": "3218",
+      "sStation": "嘉義",
+      "aStation": "后里",
+      "bTime": "",
+      "sTime": "17:14",
+      "aTime": "19:52",
+      "group": "C",
+      "index": 17
+    },
+    {
+      "number": "068-1-2",
+      "train": "3297",
+      "sStation": "后里",
+      "aStation": "彰化",
+      "bTime": "",
+      "sTime": "20:20",
+      "aTime": "21:19",
+      "group": "C",
+      "index": 17
+    },
+    {
+      "number": "068-1-3",
+      "train": "2263",
+      "sStation": "彰化",
+      "aStation": "嘉義",
+      "bTime": "",
+      "sTime": "22:46",
+      "aTime": "0:11",
+      "group": "C",
+      "index": 17
+    },
+    {
+      "number": "068-2-1",
+      "train": "跨夜",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "0:41",
+      "group": "C",
+      "index": 18
+    },
+    {
+      "number": "069",
+      "train": "休息日",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "C",
+      "index": 19
+    },
+    {
+      "number": "070",
+      "train": "例假(第三週)",
+      "sStation": "",
+      "aStation": "",
+      "bTime": "",
+      "sTime": "",
+      "aTime": "",
+      "group": "C",
+      "index": 20
+    }
+  ],
+  "stations": [
+    {
+      "no": "0900",
+      "name": "基隆",
+      "km": 0
+    },
+    {
+      "no": "0910",
+      "name": "三坑",
+      "km": 1.5
+    },
+    {
+      "no": "0920",
+      "name": "八堵",
+      "km": 3.9
+    },
+    {
+      "no": "0930",
+      "name": "七堵",
+      "km": 6.2
+    },
+    {
+      "no": "0940",
+      "name": "百福",
+      "km": 8.9
+    },
+    {
+      "no": "0950",
+      "name": "五堵",
+      "km": 11.9
+    },
+    {
+      "no": "0960",
+      "name": "汐止",
+      "km": 13.3
+    },
+    {
+      "no": "0970",
+      "name": "汐科",
+      "km": 14.6
+    },
+    {
+      "no": "0980",
+      "name": "南港",
+      "km": 19.3
+    },
+    {
+      "no": "0990",
+      "name": "松山",
+      "km": 22.1
+    },
+    {
+      "no": "1000",
+      "name": "臺北",
+      "km": 28.5
+    },
+    {
+      "no": "1010",
+      "name": "萬華",
+      "km": 31.3
+    },
+    {
+      "no": "1020",
+      "name": "板橋",
+      "km": 35.7
+    },
+    {
+      "no": "1030",
+      "name": "浮洲",
+      "km": 38.1
+    },
+    {
+      "no": "1040",
+      "name": "樹林",
+      "km": 41.1
+    },
+    {
+      "no": "1050",
+      "name": "南樹林",
+      "km": 43.1
+    },
+    {
+      "no": "1060",
+      "name": "山佳",
+      "km": 45
+    },
+    {
+      "no": "1070",
+      "name": "鶯歌",
+      "km": 49.4
+    },
+    {
+      "no": "1075",
+      "name": "鳳鳴",
+      "km": 54.4
+    },
+    {
+      "no": "1080",
+      "name": "桃園",
+      "km": 57.6
+    },
+    {
+      "no": "1090",
+      "name": "內壢",
+      "km": 63.5
+    },
+    {
+      "no": "1100",
+      "name": "中壢",
+      "km": 67.5
+    },
+    {
+      "no": "1105",
+      "name": "平鎮",
+      "km": null
+    },
+    {
+      "no": "1110",
+      "name": "埔心",
+      "km": 73.3
+    },
+    {
+      "no": "1120",
+      "name": "楊梅",
+      "km": 77.3
+    },
+    {
+      "no": "1130",
+      "name": "富岡",
+      "km": 84.1
+    },
+    {
+      "no": "1140",
+      "name": "新富",
+      "km": 85.8
+    },
+    {
+      "no": "1150",
+      "name": "北湖",
+      "km": 87.3
+    },
+    {
+      "no": "1160",
+      "name": "湖口",
+      "km": 89.8
+    },
+    {
+      "no": "1170",
+      "name": "新豐",
+      "km": 96
+    },
+    {
+      "no": "1180",
+      "name": "竹北",
+      "km": 100.8
+    },
+    {
+      "no": "1190",
+      "name": "北新竹",
+      "km": 105.2
+    },
+    {
+      "no": "1210",
+      "name": "新竹",
+      "km": 106.6
+    },
+    {
+      "no": "1220",
+      "name": "三姓橋",
+      "km": 111.4
+    },
+    {
+      "no": "1230",
+      "name": "香山",
+      "km": 114.6
+    },
+    {
+      "no": "1240",
+      "name": "崎頂",
+      "km": 120.8
+    },
+    {
+      "no": "1250",
+      "name": "竹南",
+      "km": 125.3
+    },
+    {
+      "no": "3140",
+      "name": "造橋",
+      "km": 130.7
+    },
+    {
+      "no": "3150",
+      "name": "豐富",
+      "km": 136.6
+    },
+    {
+      "no": "3160",
+      "name": "苗栗",
+      "km": 140.6
+    },
+    {
+      "no": "3170",
+      "name": "南勢",
+      "km": 147.2
+    },
+    {
+      "no": "3180",
+      "name": "銅鑼",
+      "km": 151.4
+    },
+    {
+      "no": "3190",
+      "name": "三義",
+      "km": 158.8
+    },
+    {
+      "no": "3210",
+      "name": "泰安",
+      "km": 169.7
+    },
+    {
+      "no": "3220",
+      "name": "后里",
+      "km": 172.3
+    },
+    {
+      "no": "3230",
+      "name": "豐原",
+      "km": 179
+    },
+    {
+      "no": "3240",
+      "name": "栗林",
+      "km": 181.6
+    },
+    {
+      "no": "3250",
+      "name": "潭子",
+      "km": 184.1
+    },
+    {
+      "no": "3260",
+      "name": "頭家厝",
+      "km": 186
+    },
+    {
+      "no": "3270",
+      "name": "松竹",
+      "km": 187.7
+    },
+    {
+      "no": "3280",
+      "name": "太原",
+      "km": 189.5
+    },
+    {
+      "no": "3290",
+      "name": "精武",
+      "km": 191.2
+    },
+    {
+      "no": "3300",
+      "name": "臺中",
+      "km": 193.1
+    },
+    {
+      "no": "3310",
+      "name": "五權",
+      "km": 195.3
+    },
+    {
+      "no": "3320",
+      "name": "大慶",
+      "km": 197.4
+    },
+    {
+      "no": "3330",
+      "name": "烏日",
+      "km": 200.5
+    },
+    {
+      "no": "3340",
+      "name": "新烏日",
+      "km": 201.4
+    },
+    {
+      "no": "3350",
+      "name": "成功",
+      "km": 203.8
+    },
+    {
+      "no": "3360",
+      "name": "彰化",
+      "km": 210.9
+    },
+    {
+      "no": "3370",
+      "name": "花壇",
+      "km": 217.5
+    },
+    {
+      "no": "3380",
+      "name": "大村",
+      "km": 222.1
+    },
+    {
+      "no": "3390",
+      "name": "員林",
+      "km": 225.6
+    },
+    {
+      "no": "3400",
+      "name": "永靖",
+      "km": 229.1
+    },
+    {
+      "no": "3410",
+      "name": "社頭",
+      "km": 232.8
+    },
+    {
+      "no": "3420",
+      "name": "田中",
+      "km": 237.1
+    },
+    {
+      "no": "3430",
+      "name": "二水",
+      "km": 242.9
+    },
+    {
+      "no": "3450",
+      "name": "林內",
+      "km": 251
+    },
+    {
+      "no": "3460",
+      "name": "石榴",
+      "km": 255.8
+    },
+    {
+      "no": "3470",
+      "name": "斗六",
+      "km": 260.6
+    },
+    {
+      "no": "3480",
+      "name": "斗南",
+      "km": 268.2
+    },
+    {
+      "no": "3490",
+      "name": "石龜",
+      "km": 272.1
+    },
+    {
+      "no": "4050",
+      "name": "大林",
+      "km": 276.7
+    },
+    {
+      "no": "4060",
+      "name": "民雄",
+      "km": 282.5
+    },
+    {
+      "no": "4070",
+      "name": "嘉北",
+      "km": 289.2
+    },
+    {
+      "no": "4080",
+      "name": "嘉義",
+      "km": 291.8
+    },
+    {
+      "no": "4090",
+      "name": "水上",
+      "km": 298.4
+    },
+    {
+      "no": "4100",
+      "name": "南靖",
+      "km": 301
+    },
+    {
+      "no": "4110",
+      "name": "後壁",
+      "km": 307
+    },
+    {
+      "no": "4120",
+      "name": "新營",
+      "km": 314.7
+    },
+    {
+      "no": "4130",
+      "name": "柳營",
+      "km": 318
+    },
+    {
+      "no": "4140",
+      "name": "林鳳營",
+      "km": 321.9
+    },
+    {
+      "no": "4150",
+      "name": "隆田",
+      "km": 327.4
+    },
+    {
+      "no": "4160",
+      "name": "拔林",
+      "km": 329.6
+    },
+    {
+      "no": "4170",
+      "name": "善化",
+      "km": 334.2
+    },
+    {
+      "no": "4180",
+      "name": "南科",
+      "km": 337.1
+    },
+    {
+      "no": "4190",
+      "name": "新市",
+      "km": 341.8
+    },
+    {
+      "no": "4200",
+      "name": "永康",
+      "km": 346.8
+    },
+    {
+      "no": "4210",
+      "name": "大橋",
+      "km": 350.5
+    },
+    {
+      "no": "4220",
+      "name": "臺南",
+      "km": 353.2
+    },
+    {
+      "no": "4230",
+      "name": "林森",
+      "km": null
+    },
+    {
+      "no": "4240",
+      "name": "南臺南",
+      "km": null
+    },
+    {
+      "no": "4250",
+      "name": "保安",
+      "km": 360.8
+    },
+    {
+      "no": "4260",
+      "name": "仁德",
+      "km": 362.2
+    },
+    {
+      "no": "4270",
+      "name": "中洲",
+      "km": 364.7
+    },
+    {
+      "no": "4290",
+      "name": "大湖",
+      "km": 367.6
+    },
+    {
+      "no": "4300",
+      "name": "路竹",
+      "km": 370.6
+    },
+    {
+      "no": "4310",
+      "name": "岡山",
+      "km": 378.4
+    },
+    {
+      "no": "4320",
+      "name": "橋頭",
+      "km": 382
+    },
+    {
+      "no": "4330",
+      "name": "楠梓",
+      "km": 386.2
+    },
+    {
+      "no": "4340",
+      "name": "新左營",
+      "km": 391.3
+    },
+    {
+      "no": "4350",
+      "name": "左營",
+      "km": 393.3
+    },
+    {
+      "no": "4360",
+      "name": "內惟",
+      "km": 394.4
+    },
+    {
+      "no": "4370",
+      "name": "美術館",
+      "km": 396.1
+    },
+    {
+      "no": "4380",
+      "name": "鼓山",
+      "km": 397.3
+    },
+    {
+      "no": "4390",
+      "name": "三塊厝",
+      "km": 399
+    },
+    {
+      "no": "4400",
+      "name": "高雄",
+      "km": 399.9
+    },
+    {
+      "no": "4410",
+      "name": "民族",
+      "km": 401.2
+    },
+    {
+      "no": "4420",
+      "name": "科工館",
+      "km": 402.3
+    },
+    {
+      "no": "4430",
+      "name": "正義",
+      "km": 404.1
+    },
+    {
+      "no": "4440",
+      "name": "鳳山",
+      "km": 405.4
+    },
+    {
+      "no": "4450",
+      "name": "後庄",
+      "km": 409.3
+    },
+    {
+      "no": "4460",
+      "name": "九曲堂",
+      "km": 413.5
+    },
+    {
+      "no": "4470",
+      "name": "六塊厝",
+      "km": 418.5
+    },
+    {
+      "no": "5000",
+      "name": "屏東",
+      "km": 420.8
+    },
+    {
+      "no": "5010",
+      "name": "歸來",
+      "km": 423.4
+    },
+    {
+      "no": "5020",
+      "name": "麟洛",
+      "km": 425.7
+    },
+    {
+      "no": "5030",
+      "name": "西勢",
+      "km": 428.1
+    },
+    {
+      "no": "5040",
+      "name": "竹田",
+      "km": 431.8
+    },
+    {
+      "no": "5050",
+      "name": "潮州",
+      "km": 435.8
+    },
+    {
+      "no": "5060",
+      "name": "崁頂",
+      "km": 440.7
+    },
+    {
+      "no": "5070",
+      "name": "南州",
+      "km": 443.1
+    },
+    {
+      "no": "5080",
+      "name": "鎮安",
+      "km": 446.9
+    },
+    {
+      "no": "5090",
+      "name": "林邊",
+      "km": 450
+    },
+    {
+      "no": "5100",
+      "name": "佳冬",
+      "km": 453.9
+    },
+    {
+      "no": "5110",
+      "name": "東海",
+      "km": 457
+    },
+    {
+      "no": "5120",
+      "name": "枋寮",
+      "km": 461.1
+    }
+  ]
+}
