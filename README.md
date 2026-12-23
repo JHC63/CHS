@@ -14,10 +14,12 @@
 
 ---
 
-## 部署架構（GitHub `JHC63/CHS` + Cloudflare Pages）
+## 部署架構（GitHub `JHC63/CHS` + Cloudflare Pages / Workers）
 
-- GitHub Repository：`https://github.com/JHC63/CHS`（branch `main`）
-- Cloudflare Pages 靜態輸出目錄：`public`（Build command 留空）
+- **正式網址**：`https://chs.crew-schedule.workers.dev/`
+- **GitHub Repository**：`https://github.com/JHC63/CHS`（branch `main`）
+- **靜態輸出目錄**：`public`（定義於 `wrangler.jsonc`）
+- **自動部署設定（選配，一次綁定）**：前往 Cloudflare Dashboard → **Workers & Pages → `chs` → Settings → Build** → 連接 GitHub `JHC63/CHS`（Branch `main`、Build command 留空、Deploy command `npx wrangler deploy`），之後只要在 GitHub 網頁上傳新版 `public/data/schedule.json` 按 Commit 就會自動更新！也可隨時在本機執行 `npm run deploy` 立即更新。
 
 ---
 

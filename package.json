@@ -5,6 +5,11 @@
   "description": "嘉義車長（A/B/C組）零個資純前端班表查詢 PWA（Cloudflare Pages）",
   "scripts": {
     "dev": "node test/serve.js",
-    "test": "node test/run-engine.js"
+    "test": "node test/run-engine.js",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
   }
 }
